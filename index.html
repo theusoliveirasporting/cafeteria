@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cafeteria MatheusDEV | A Arte do Café Artesanal</title>
+    <meta
+      name="description"
+      content="Café de especialidade, brunch artesanal e um ambiente único no coração da cidade. Descubra a nossa paixão pelo grão."
+    />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="scroll-progress"></div>
+
+    <!-- Skip Link for Accessibility -->
+    <a href="#main-content" class="skip-link">Saltar para o conteúdo</a>
+
+    <!-- Header Editorial -->
+    <header class="header">
+      <div class="container">
+        <a href="#home" class="logo">
+          <img
+            src="./imagens/logocafeteria.png"
+            alt="Cafeteria MatheusDEV Logo"
+            loading="lazy"
+          />
+        </a>
+
+        <nav class="navbar">
+          <a href="#home">Início</a>
+          <a href="#sobre">Nossa Alma</a>
+          <a href="#galeria">O Espaço</a>
+          <a href="#menu">Menu</a>
+          <a href="#testemunhos">Citações</a>
+          <a href="#footer">Contactos</a>
+        </nav>
+
+        <button class="nav-toggle" aria-label="Abrir menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- Hero Section -->
+      <section class="caixa-principal" id="home">
+        <div class="container hero-layout">
+          <div class="hero-text" data-reveal>
+            <h3>Mãos <span>Artesanais.</span></h3>
+            <p>
+              Onde o tempo abranda e o café de especialidade ganha vida. Um
+              refúgio dedicado à cultura do grão e ao design acolhedor.
+            </p>
+            <a href="#menu" class="botao-link">Explorar Menu</a>
+          </div>
+
+          <div class="hero-video-frame" data-reveal>
+            <video
+              autoplay
+              muted
+              loop
+              playsinline
+              poster="./imagens/barista.jpg"
+            >
+              <source src="./videos/coffe.mp4" type="video/mp4" />
+            </video>
+          </div>
+        </div>
+      </section>
+
+      <!-- Narrativa -->
+      <section class="caixa-sobre" id="sobre">
+        <div class="container">
+          <div class="narrativa-grid">
+            <div class="narrativa-img" data-reveal>
+              <img
+                src="./imagens/barista.jpg"
+                alt="A Arte da Preparação"
+                loading="lazy"
+              />
+            </div>
+            <div class="narrativa-text" data-reveal>
+              <div class="titulo-editorial">
+                <h2><span>Nossa</span> Alma</h2>
+              </div>
+              <p>
+                Nascemos da paixão pelo processo. Para nós, o café não é apenas
+                uma bebida, é uma arte que começa no produtor e termina na sua
+                chávena. Cada grão é selecionado pela sua história, cada torra é
+                um compromisso com a qualidade.
+              </p>
+              <p>
+                No coração da cidade, criámos um espaço onde o minimalismo
+                encontra o conforto, e onde cada detalhe foi pensado para elevar
+                a sua experiência sensorial.
+              </p>
+              <a
+                href="#galeria"
+                class="botao-link"
+                style="padding: 1.5rem 4rem; font-size: 1.2rem"
+                >Conhecer Espaço</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Galeria -->
+      <section class="caixa-galeria" id="galeria">
+        <span class="bg-ornament" style="top: 10%; right: -5%">Artisan</span>
+        <div class="container">
+          <div class="titulo-editorial" data-reveal>
+            <h2><span>O</span> Espaço</h2>
+          </div>
+          <div class="galeria-masonry">
+            <div class="galeria-item item-l" data-reveal>
+              <img
+                src="./imagens/nossoespaço1.jpg"
+                alt="Ambiente de Bar"
+                loading="lazy"
+              />
+            </div>
+            <div class="galeria-item item-s" data-reveal>
+              <img
+                src="./imagens/nossoespaço2.png"
+                alt="Detalhes Design"
+                loading="lazy"
+              />
+            </div>
+            <div class="galeria-item item-s" data-reveal>
+              <img
+                src="./imagens/nossoespaço3.png"
+                alt="Barista Area"
+                loading="lazy"
+              />
+            </div>
+            <div class="galeria-item item-m" data-reveal>
+              <img
+                src="./imagens/maquinadecafe.jpg"
+                alt="Equipamento PRO"
+                loading="lazy"
+              />
+            </div>
+            <div class="galeria-item item-m" data-reveal>
+              <img
+                src="./imagens/espaco_luxury_1.png"
+                alt="Lounge Area"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Menu Boutique -->
+      <section class="caixa-menu" id="menu">
+        <span class="bg-ornament" style="bottom: 5%; left: -5%">Roast</span>
+        <div class="container">
+          <div class="titulo-editorial" data-reveal>
+            <h2><span>O</span> Menu</h2>
+          </div>
+
+          <div class="menu-header" data-reveal>
+            <button class="tab-btn active" data-category="cafes">Puros</button>
+            <button class="tab-btn" data-category="comida">Artesanal</button>
+            <button class="tab-btn" data-category="combos">Combos</button>
+          </div>
+
+          <div class="menu-lista">
+            <!-- Cafés -->
+            <div class="menu-card" data-category="cafes" data-reveal>
+              <img src="./imagens/cafe1.png" alt="Flat White" loading="lazy" />
+              <div class="menu-card-info">
+                <h3>Flat White</h3>
+                <p>Textura aveludada e expresso duplo.</p>
+                <span class="price">3.80€</span>
+              </div>
+            </div>
+            <div class="menu-card" data-category="cafes" data-reveal>
+              <img src="./imagens/cafe2.png" alt="V60 Filtro" loading="lazy" />
+              <div class="menu-card-info">
+                <h3>V60 Hand Brew</h3>
+                <p>Grãos sazonais de origem única.</p>
+                <span class="price">4.20€</span>
+              </div>
+            </div>
+            <div class="menu-card" data-category="cafes" data-reveal>
+              <img
+                src="./imagens/cafe3.png"
+                alt="Nitro Cold Brew"
+                loading="lazy"
+              />
+              <div class="menu-card-info">
+                <h3>Nitro Cold Brew</h3>
+                <p>Infundido a frio durante 18h.</p>
+                <span class="price">4.50€</span>
+              </div>
+            </div>
+            <div class="menu-card" data-category="cafes" data-reveal>
+              <img src="./imagens/cafe4.png" alt="Cappuccino" loading="lazy" />
+              <div class="menu-card-info">
+                <h3>Cappuccino Italiano</h3>
+                <p>Equilíbrio perfeito de leite e café.</p>
+                <span class="price">3.20€</span>
+              </div>
+            </div>
+            <div class="menu-card" data-category="cafes" data-reveal>
+              <img
+                src="./imagens/cafeespecial.jpg"
+                alt="Café de Especialidade"
+                loading="lazy"
+              />
+              <div class="menu-card-info">
+                <h3>Lote Especial</h3>
+                <p>Torra exclusiva Cafeteria MatheusDEV.</p>
+                <span class="price">5.00€</span>
+              </div>
+            </div>
+            <!-- Lanches -->
+            <div
+              class="menu-card"
+              data-category="comida"
+              data-reveal
+              style="display: none"
+            >
+              <img
+                src="./imagens/lanche1.jpg"
+                alt="Brunch Bowl"
+                loading="lazy"
+              />
+              <div class="menu-card-info">
+                <h3>Brunch Artisan</h3>
+                <p>Ingredientes frescos da época.</p>
+                <span class="price">12.50€</span>
+              </div>
+            </div>
+            <div
+              class="menu-card"
+              data-category="comida"
+              data-reveal
+              style="display: none"
+            >
+              <img src="./imagens/lanche2.jpg" alt="Tosta" loading="lazy" />
+              <div class="menu-card-info">
+                <h3>Tosta Sourdough</h3>
+                <p>Pão de fermentação natural.</p>
+                <span class="price">8.50€</span>
+              </div>
+            </div>
+            <div
+              class="menu-card"
+              data-category="comida"
+              data-reveal
+              style="display: none"
+            >
+              <img src="./imagens/lanche3.jpg" alt="Bolos" loading="lazy" />
+              <div class="menu-card-info">
+                <h3>Bolinhos Artesanais</h3>
+                <p>Fornada de pequenos bolos caseiros.</p>
+                <span class="price">4.80€</span>
+              </div>
+            </div>
+            <div
+              class="menu-card"
+              data-category="comida"
+              data-reveal
+              style="display: none"
+            >
+              <img src="./imagens/lanche4.jpg" alt="Muffins" loading="lazy" />
+              <div class="menu-card-info">
+                <h3>Muffins do Dia</h3>
+                <p>Textura húmida com frutos silvestres.</p>
+                <span class="price">3.50€</span>
+              </div>
+            </div>
+            <div
+              class="menu-card"
+              data-category="comida"
+              data-reveal
+              style="display: none"
+            >
+              <img src="./imagens/lanche5.png" alt="Salgados" loading="lazy" />
+              <div class="menu-card-info">
+                <h3>Pão com Chouriço</h3>
+                <p>Receita tradicional em forno de lenha.</p>
+                <span class="price">2.50€</span>
+              </div>
+            </div>
+            <div
+              class="menu-card"
+              data-category="comida"
+              data-reveal
+              style="display: none"
+            >
+              <img src="./imagens/lanche6.png" alt="Croissant" loading="lazy" />
+              <div class="menu-card-info">
+                <h3>Croissant Brioche</h3>
+                <p>Amanteigado e estaladiço.</p>
+                <span class="price">2.20€</span>
+              </div>
+            </div>
+            <!-- Combos -->
+            <div
+              class="menu-card"
+              data-category="combos"
+              data-reveal
+              style="display: none"
+            >
+              <img src="./imagens/menu.png" alt="Combo 1" loading="lazy" />
+              <div class="menu-card-info">
+                <h3>Combo Signature</h3>
+                <p>Seleção do barista com acompanhamento.</p>
+                <span class="price">5.50€</span>
+              </div>
+            </div>
+            <div
+              class="menu-card"
+              data-category="combos"
+              data-reveal
+              style="display: none"
+            >
+              <img src="./imagens/menu2.png" alt="Combo 2" loading="lazy" />
+              <div class="menu-card-info">
+                <h3>Brunch Combo</h3>
+                <p>O equilíbrio perfeito para a sua manhã.</p>
+                <span class="price">8.50€</span>
+              </div>
+            </div>
+            <div
+              class="menu-card"
+              data-category="combos"
+              data-reveal
+              style="display: none"
+            >
+              <img src="./imagens/menu3.png" alt="Combo 3" loading="lazy" />
+              <div class="menu-card-info">
+                <h3>Afternoon Break</h3>
+                <span class="price">6.00€</span>
+              </div>
+            </div>
+            <div
+              class="menu-card"
+              data-category="combos"
+              data-reveal
+              style="display: none"
+            >
+              <img src="./imagens/menu4.png" alt="Combo 4" loading="lazy" />
+              <div class="menu-card-info">
+                <h3>Energy Pack</h3>
+                <span class="price">7.50€</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testemunhos -->
+      <section class="caixa-testemunhos" id="testemunhos">
+        <div class="container citacao-container">
+          <div data-reveal>
+            <p>
+              "Um espaço onde cada detalhe conta a história do café.
+              Simplesmente sublime."
+            </p>
+            <div class="citacao-autor">
+              <img
+                src="./imagens/pessoa2.png"
+                alt="Ricardo Santos"
+                loading="lazy"
+              />
+              <h4>Ricardo Santos, <small>Amante de Café</small></h4>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Rodapé Editorial -->
+    <footer class="footer-editorial" id="footer">
+      <div class="container">
+        <div class="footer-main">
+          <div class="footer-brand" data-reveal>
+            <img
+              src="./imagens/logocafeteria.png"
+              alt="Logo Footer"
+              class="footer-logo"
+              loading="lazy"
+            />
+            <p class="footer-manifesto">
+              Elevamos o café a uma forma de arte. Onde o minimalismo encontra o
+              conforto absoluto no coração de Lisboa.
+            </p>
+            <div class="social-icons-deluxe">
+              <a
+                href="https://instagram.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a
+                href="https://facebook.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Facebook"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a
+                href="https://whatsapp.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="WhatsApp"
+                ><i class="fab fa-whatsapp"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="footer-info" data-reveal>
+            <div class="info-block">
+              <h4>Localização</h4>
+              <p>Rua do Grão Especial, 123<br />Lisboa, Portugal</p>
+              <a
+                href="https://goo.gl/maps/example"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="map-link"
+                ><i class="fas fa-map-marker-alt"></i> Ver no Mapa</a
+              >
+            </div>
+            <div class="info-block">
+              <h4>Horário</h4>
+              <p>Segunda - Sábado<br />09h00 — 19h00</p>
+            </div>
+          </div>
+
+          <div class="footer-map-visual" data-reveal>
+            <div class="map-frame">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3113.3148149!2d-9.139!3d38.71!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd19331a6!2sLisbon!5e0!3m2!1sen!2spt!4v1620000000000!5m2!1sen!2spt"
+                width="100%"
+                height="100%"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2026 Cafeteria MatheusDEV. Todos os direitos reservados.</p>
+          <p class="credits">
+            Design & Tech por <span class="highlight">MatheusDEV</span>
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+      <span class="lightbox-close">&times;</span>
+      <img
+        class="lightbox-content"
+        id="lightbox-img"
+        src=""
+        alt="Imagem em destaque"
+      />
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
